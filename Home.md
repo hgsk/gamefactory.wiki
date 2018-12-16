@@ -25,13 +25,6 @@ Game Engine Architecture, Game programming gems, Gamasutra
 
 # メカニクス
 
-[ターン](turn)
-[アクションポイント](action-point)
-[カード](cards)
-[捕獲殲滅](capture-eliminate)
-[キャッチアップ](catch-up)
-[ダイス](dice)
-
 ## 勝敗
 
 ゴール
