@@ -2,7 +2,9 @@ Game Factory Wiki
 
 ゲームジャムに必要な技術的側面からゲームを分類している。
 
-Game Engine Architecture, Game programming gemsなどを参考にした。
+Game Engine Architecture, Game programming gems, Gamasutra
+
+などを参考にした。
 
 # アート
 
@@ -131,12 +133,29 @@ Reload And Ammo
 
 ## コンパイラ
 
-# デザイン
+# ゲームプレイ
+
+http://www.gameplaydesignpatterns.org/
+
+## ストーリーテリング（世界観）
+設定 対立 合意
+
 ## キャラクター
 ## プロット
 ## シナリオ
 ## ダイアログ
 ## レベルデザイン
+Multiple Path
+Local fights
+Collision points
+Reference points
+Defense Areas
+Risk Incentive
+
+
+マップ
+
+
 ## デバッグ
 [Profiler](profiler) [AI](ai)
 ## チート
@@ -146,3 +165,57 @@ Reload And Ammo
 [git](git) [ロック](lock)
 
 
+# ゲームジャンル
+
+アクション
+アドベンチャー
+AR
+アーケード
+ボードゲーム
+カードゲーム
+カジュアルゲーム
+CoOps
+ダイス
+カードコレクション
+RPG
+コンセプチュアル
+コンソール
+アート
+格闘
+FPS
+ギャンブル
+ゲームブック
+インディーズ
+不完全情報ゲーム
+マネージメント
+MMO
+ミニチュア
+MOVA
+オンライン
+オープンワールド
+パーティ
+完全情報ゲーム
+Pervasive
+ピンボール
+プラットフォーム
+プレイバック
+プールゲーム
+プログラミング
+パズル
+クイズ
+レース
+リアルタイム
+RTS
+ローグライク
+サンドボックス
+シリアスゲーム
+ソーシャルメディア
+スポーツ
+ストラテジー
+TRPG
+チーム制
+タワーディフェンス
+ターン制
+戦争
+ゼロプレイヤー
+ノンゲーム
