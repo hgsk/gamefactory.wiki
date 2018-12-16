@@ -138,8 +138,23 @@ http://www.gameplaydesignpatterns.org/
 ## ストーリーテリング（世界観）
 主題 対立 昇華
 背景 ムード
+
+
+## Emergent Narrative
+https://www.mcvuk.com/development/designing-game-narrative-how-to-create-a-great-story
+
+プレイヤーストーリー 旅 シミュレーション プロシージャル
+
+## Narrative Prototypes
+https://www.youtube.com/watch?v=taxcb_5lEI8
+https://www.gamedesigning.org/learn/game-plot/
+`Save time and money by reducing the risk that your elaborate ideas only make sense in your head`
+
+アイデア, 締め切り, プロトタイパー, サプライ, 参考資料, 個人的な経験, フォーカス（Why?How?）
+
 ## プレイヤー
 ランク プロフィール アバター 視点
+
 
 ## キャラクター
 [能力](ability) 名前 
