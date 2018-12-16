@@ -1,6 +1,6 @@
 Game Factory Wiki
 
-ゲームジャムに必要な技術的側面からゲームを分類している。
+ゲームジャムに必要な技術的側面からゲームの要素を分類した。
 
 Game Engine Architecture, Game programming gems, Gamasutra
 
@@ -18,7 +18,12 @@ Game Engine Architecture, Game programming gems, Gamasutra
 [Keyframe](keyframe) [Skeltal](skeltal) [Morphing](morphing) [Tweening](tweening) 
 
 ## 状態遷移
+
+[有限ステートマシン](finite-state-machine)
+
+
 ## パーティクル
+
 ## エフェクト
 ## レンダリング
 - ポストプロセス
@@ -131,13 +136,18 @@ Reload And Ammo
 http://www.gameplaydesignpatterns.org/
 
 ## ストーリーテリング（世界観）
-設定 対立 合意
+主題 対立 昇華
+背景 ムード
+## プレイヤー
+ランク プロフィール アバター 視点
 
 ## キャラクター
+[能力](ability) 名前 
 ## プロット
+![](https://www.mcvuk.com/.image/c_limit%2Ccs_srgb%2Cq_auto:good%2Cw_600/MTUzMDY4NTQ4MDQxNjE0MzQz/image-placeholder-title.webp)
 ## シナリオ
 ## ダイアログ
-## レベルデザイン
+## レベルデザイン(マップデザイン)
 Multiple Path
 Local fights
 Collision points
@@ -146,17 +156,18 @@ Defense Areas
 Risk Incentive
 
 
-マップ
-
-
 ## デバッグ
-[Profiler](profiler) [AI](ai)
+[Profiler](profiler) [Aging](aging) [AI](ai)
+
 ## チート
+[セキュリティ](security) [暗号化]() [難読化]() [チェックサム]() [操作履歴]() [統計]()
+[ブロックチェーン]() [クラウドゲーム]() [多数決]()
 
 
 ## マネジメント
-[git](git) [ロック](lock)
 
+[git](git) [リソースロック](lock)
+[ワークフロー](workflow)
 
 # ゲームジャンル
 
