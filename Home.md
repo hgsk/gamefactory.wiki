@@ -1,5 +1,7 @@
 Game Factory Wiki
 
+ゲームジャムに必要な技術的側面からゲームを分類している。
+
 Game Engine Architecture, Game programming gemsなどを参考にした。
 
 # アート
