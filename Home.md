@@ -1,0 +1,146 @@
+Game Factory Wiki
+
+Game Engine Architecture, Game programming gemsなどを参考にした。
+
+# アート
+
+## 空間
+[2D](2d) [3D](3d) [カメラ](camera) [ライト](light)
+## スプライト
+[ドット絵](pixel-art) [解像度](resolution) [アスペクト比](aspect-ratio)
+[アトラス](atlas) 
+## アニメーション
+
+[Keyframe](keyframe) [Skeltal](skeltal) [Morphing](morphing) [Tweening](tweening) 
+
+## 状態遷移
+## パーティクル
+## エフェクト
+## レンダリング
+- ポストプロセス
+
+# メカニクス
+
+[ターン](turn)
+[アクションポイント](action-point)
+[カード](cards)
+[捕獲殲滅](capture-eliminate)
+[キャッチアップ](catch-up)
+[ダイス](dice)
+
+## 勝敗
+
+ゴール
+クエスト
+勝ち残り戦
+占拠
+パズル
+レース
+建築
+テリトリー
+ビクトリーポイント
+
+
+## Board Game 51 Mechanics
+
+http://www.gamelevellearn.com/
+
+[Worker Placement](worker-placement)
+[Voting](voting)
+[Variable Player Powers](variable-player-powers)
+[Variable Phase Order](variable-phase-order)
+[Trading](trading)
+[Time track](time-track)
+[Tile placement](tile-placement)
+[Take that!](take-that)
+[Storytelling](story-telling)
+Stock Holding
+Simultaneous Action Selection
+Simulation Games
+Set Collection
+Secret Unit Deployment
+Route Building
+Roll/Spin and Move
+Role Playing
+Press Your Luck
+Pick Up And Deliver
+Pattern Recognition
+Pattern Building
+Partnerships
+Modular Board
+Hand Management
+Grid Movement
+Dice Rolling
+Deck/Pool Building
+Commodity Speculation
+Cooperative Games
+Card Drafting
+Campaign/Battle Card Driven
+Betting/Wagering
+Auction/Bidding
+Area Movement
+Area Enclosure
+Area Control/Area Influence
+Action Point Allowance System
+Action/Movement Programming
+Acting
+
+Bad Pattern(For realistic)
+
+Bad AI
+Car Damage
+Sneaking
+Reload And Ammo
+
+
+## ゲームオブジェクト
+
+## 制限
+
+[Constraints](constraint)
+
+## 数学
+
+# 移動
+
+[Grid](grid)
+
+## ランダム
+
+## スコア
+
+## 入力
+
+## 物理演算
+
+## 衝突
+
+## マスタ
+[Asset](asset) [Database](database)
+
+## UI
+
+## デザインパターン
+[Command](command) [Flyweight](flyweight) [Observer](observer) [Prototype](prototype) [Singleton](singleton) [State](state)
+[Game Loop)(game-loop) [Double Buffer](double-buffer) [Update](update)
+[Component](component) [Behavior](behavior) [Type Object](type-object) [Event Queue](event-queue) [Service Locator](service-locator) [Dependency Injection](dependency-injection) [Object Pool](object-pool) [Dirty flag](dirty-flag) [Async](async) [ECS](ecs) 
+
+## テスト
+
+## コンパイラ
+
+# デザイン
+## キャラクター
+## プロット
+## シナリオ
+## ダイアログ
+## レベルデザイン
+## デバッグ
+[Profiler](profiler) [AI](ai)
+## チート
+
+
+## マネジメント
+[git](git) [ロック](lock)
+
+
