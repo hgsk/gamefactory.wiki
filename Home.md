@@ -13,6 +13,11 @@ Game Engine Architecture, Game programming gems, Gamasutra
 ## スプライト
 [ドット絵](pixel-art) [解像度](resolution) [アスペクト比](aspect-ratio)
 [アトラス](atlas) 
+
+## シェーダー
+
+## テクスチャ
+
 ## アニメーション
 
 [Keyframe](keyframe) [Skeltal](skeltal) [Morphing](morphing) [Tweening](tweening) 
@@ -25,6 +30,8 @@ Game Engine Architecture, Game programming gems, Gamasutra
 ## パーティクル
 
 ## エフェクト
+[Line](line) [Trail](trail) [Billboard](billboard)
+
 ## レンダリング
 - ポストプロセス
 
